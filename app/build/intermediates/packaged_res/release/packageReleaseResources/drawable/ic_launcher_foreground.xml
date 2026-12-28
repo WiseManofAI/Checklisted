@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left and right subtle alarm bell ear ticks -->
+    <path
+        android:pathData="M33,36 L41,30"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M75,36 L67,30"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.6"
+        android:strokeLineCap="round" />
+    <!-- Crisp circular checklist ring -->
+    <path
+        android:pathData="M54,35 A21,21 0 1,1 53.99,35 Z"
+        android:fillColor="#FFFFFF" />
+    <!-- Precision cobalt checkmark inside white clock-check disk -->
+    <path
+        android:pathData="M44.5,56.5 L51.2,63.2 L64.5,49.0"
+        android:strokeColor="#007AFF"
+        android:strokeWidth="5.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

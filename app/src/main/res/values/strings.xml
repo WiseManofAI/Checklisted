@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mark</string>
+    <string name="alarm_channel_name">Checklist Alarms</string>
+    <string name="alarm_channel_desc">Full-screen alerts for scheduled checklist alarms</string>
+    <string name="missed_channel_name">Missed Alarms</string>
+    <string name="missed_channel_desc">Reminders when an alarm times out unanswered</string>
+    <string name="status_channel_name">Active Alarm</string>
+</resources>

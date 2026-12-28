@@ -1,0 +1,45 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.mark.checklist.app-mergeReleaseResources-17:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\User\\OneDrive\\Desktop\\Mark\\app\\src\\main\\res\\values-night\\themes.xml",
+                    "from": {
+                        "startLines": "2,14",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,787",
+                        "endLines": "12,18",
+                        "endColumns": "12,12",
+                        "endOffsets": "781,1042"
+                    },
+                    "to": {
+                        "startLines": "22,33",
+                        "startColumns": "4,4",
+                        "startOffsets": "980,1711",
+                        "endLines": "32,37",
+                        "endColumns": "12,12",
+                        "endOffsets": "1706,1966"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\User\\OneDrive\\Desktop\\Mark\\app\\src\\main\\res\\values-night\\colors.xml",
+                    "from": {
+                        "startLines": "19,22,20,21,5,26,27,12,13,14,15,23,28,30,29,16,8,9,11,10",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "779,917,820,869,177,1059,1100,504,547,593,641,967,1148,1246,1196,688,312,354,454,405",
+                        "endColumns": "40,49,48,47,40,40,47,42,45,47,46,43,47,46,49,41,41,50,49,48",
+                        "endOffsets": "815,962,864,912,213,1095,1143,542,588,636,683,1006,1191,1288,1241,725,349,400,499,449"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,96,146,195,243,284,325,373,416,462,510,557,601,649,696,746,788,830,881,931",
+                        "endColumns": "40,49,48,47,40,40,47,42,45,47,46,43,47,46,49,41,41,50,49,48",
+                        "endOffsets": "91,141,190,238,279,320,368,411,457,505,552,596,644,691,741,783,825,876,926,975"
+                    }
+                }
+            ]
+        }
+    ]
+}

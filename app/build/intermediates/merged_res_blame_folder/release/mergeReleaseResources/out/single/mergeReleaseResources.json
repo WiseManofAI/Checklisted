@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_clock.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_clock.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_search.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_chevron_down.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_chevron_down.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_trash.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_trash.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_stop.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_stop.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_settings.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_close.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_chevron_right.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_check.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_play.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_plus.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_plus.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_launcher_monochrome.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_launcher_monochrome.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_subtasks.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_subtasks.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_bell.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_bell.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_bell_active.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_bell_active.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_bell_notif.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_bell_notif.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_calendar.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.mark.checklist.app-release-19:/drawable_ic_repeat.xml.flat",
+        "source": "com.mark.checklist.app-main-20:/drawable/ic_repeat.xml"
+    }
+]

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Strict 60-30-10 Palette — Dark (macOS Graphite) -->
+
+    <!-- 60% Dominant: Calm deep graphite window canvas -->
+    <color name="canvas">#161618</color>
+
+    <!-- 30% Secondary: Elevated matte cards, recessed tracks, hairlines & off-white ink -->
+    <color name="surface">#222226</color>
+    <color name="surface_elevated">#28282C</color>
+    <color name="surface_subtle">#2F2F35</color>
+    <color name="surface_pressed">#38383F</color>
+    <color name="hairline">#34343B</color>
+    <color name="ink_primary">#F5F5F7</color>
+    <color name="ink_secondary">#9E9EA6</color>
+    <color name="ink_tertiary">#6E6E76</color>
+    <color name="scrim">#88000000</color>
+
+    <!-- 10% Accent: macOS Dark System Blue -->
+    <color name="accent">#0A84FF</color>
+    <color name="accent_pressed">#369BFF</color>
+    <color name="accent_soft">#260A84FF</color>
+    <color name="accent_border">#590A84FF</color>
+    <color name="on_accent">#FFFFFF</color>
+
+    <!-- Minimal functional semantic tones -->
+    <color name="danger">#FF6961</color>
+    <color name="danger_soft">#26FF6961</color>
+    <color name="priority_high">#FF6961</color>
+    <color name="priority_medium">#FF9F0A</color>
+    <color name="priority_low">#8E8E93</color>
+</resources>
